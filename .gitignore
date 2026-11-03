@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+*alias
+
+# Python
+__pycache__/
+*.pyc
+
+# Licensed WRDS data (OptionMetrics), also over GitHub's 100 MB file limit: see README
+NVDA_DATA1.csv
+THEWORK/NVDA_DATA2.csv
+
+# Kept local: contain or may contain personal information
+Final_Paper_Volatility_Structure_NVDA.docx
+Presentation_NVDA_Volatility.pptx
+Project_Spec_v1_NVDA PAGES.pages
+Project_Spec_v1_NVDA PDF.pdf
+Project_Spec_v1_NVDA WORD.docx
+summary.md

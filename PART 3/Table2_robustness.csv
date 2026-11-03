@@ -1,0 +1,4 @@
+Config,N,Mean|ΔP|/S (%),Median ΔP/S OTM-Put (%),σ_ref_B global (%)
+"Baseline (spread≤50%, r=5%)",908085,0.469%,0.497%,49.55%
+Tighter spread (≤30%),897244,0.474%,0.505%,49.55%
+Stricter liquidity (vol≥10),457997,0.354%,0.330%,49.28%
